@@ -1,0 +1,5 @@
+case_id,qg_Mscf_per_d,qs_stb_per_d,fc_lb_per_Mscf,day,gas_retained_Mscf,oil_produced_stb,gas_injected_Mscf,gas_produced_Mscf,source
+LHS_200_003,1432,283,1.63,755,404464.515625,51253.76953125,570096.75,165632.234375,"original diagnostic summary, before anonymization"
+LHS_200_133,1201,316,8.85,755,361242.203125,51069.04296875,520017.90625,158775.703125,"original diagnostic summary, before anonymization"
+LHS_300_279,1195,435,7.26,755,360462.03125,51286.703125,518452.96875,157990.9375,"original diagnostic summary, before anonymization"
+LHS_300_282,1230,453,7.32,755,368106.953125,51404.2265625,526048.5625,157941.609375,"original diagnostic summary, before anonymization"

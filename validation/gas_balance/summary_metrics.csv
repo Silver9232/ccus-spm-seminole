@@ -1,0 +1,7 @@
+experiment,design,config,partition,target,model,rmse_mean,rmse_std,rmse_count,r2_mean,r2_std,r2_count
+gas_balance,LHS,qg_only,evaluation,Gas Retained,OLS,1711.2242906629679,11.284211698115609,5,0.9989855167396782,1.337906341365113e-05,5
+gas_balance,LHS,quadratic,evaluation,Gas Produced Volume,Quadratic,282.2415264151472,4.850745891743876,5,0.9924810822725977,0.0002575543368626468,5
+gas_balance,LHS,quadratic,evaluation,Retention Fraction,Quadratic,0.0005501757448492393,1.4219642821208893e-05,5,0.9997239865009296,1.4306359458194628e-05,5
+gas_balance,Random,qg_only,evaluation,Gas Retained,OLS,1798.2966450523866,5.928398123866664,5,0.9989068504276991,7.220344351386925e-06,5
+gas_balance,Random,quadratic,evaluation,Gas Produced Volume,Quadratic,283.4710408860271,2.705835401483094,5,0.9917669306817487,0.00015757251120915688,5
+gas_balance,Random,quadratic,evaluation,Retention Fraction,Quadratic,0.0004996061824681715,1.1192675967093742e-05,5,0.9997840060171326,9.754319697696478e-06,5

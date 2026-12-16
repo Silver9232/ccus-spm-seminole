@@ -1,3 +1,0 @@
-# Borehole supplementary benchmark — pending source recovery
-
-The final completed six-model Borehole notebook, datasets, predictions, split IDs and metric records were not recovered in this session. The older available README describes a quick-mode run and a proposed full-mode configuration. Do not publish those instructions as proof of the completed final benchmark. Add the exact final notebook and verified results, including both input domains, three training sizes, five training realizations, preprocessing, tuning settings and fixed test population. The Borehole study is a separate analytical benchmark, not validation of the Seminole simulator.

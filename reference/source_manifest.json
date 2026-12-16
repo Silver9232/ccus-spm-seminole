@@ -1,0 +1,58 @@
+{
+  "source_manuscript": "ECMX-D-26-00617_R3_WithMarks(2).docx",
+  "manuscript_sha256": "dfa52e8446c1c4664105a9bf4a50cdc51f0bce2b52d61f7804b5ebc04bda3462",
+  "datasets": [
+    {
+      "file": "data/historical/LHS_50.csv",
+      "sha256": "997c8be665a92ea76092eca1c7399c50ce8946a61c519e61599e6ee6e1affbbc",
+      "selection": "Byte-identical to historical dataset recovered in the November 29 research archive; original final R3 execution script not recovered.",
+      "matches_recovered_archive": true
+    },
+    {
+      "file": "data/historical/LHS_100.csv",
+      "sha256": "d94e5da44c37edab1456d300b81ab28602d232a06cc5d899143251c0e3fa7ae1",
+      "selection": "Byte-identical to historical dataset recovered in the November 29 research archive; original final R3 execution script not recovered.",
+      "matches_recovered_archive": true
+    },
+    {
+      "file": "data/historical/LHS_200.csv",
+      "sha256": "b70d71e5104a6770640dea7acfb2acd44d9c5d8b11910b057841d323d46cce49",
+      "selection": "Byte-identical to historical dataset recovered in the November 29 research archive; original final R3 execution script not recovered.",
+      "matches_recovered_archive": true
+    },
+    {
+      "file": "data/historical/LHS_300.csv",
+      "sha256": "8928fb1013f612de91221bb47ecbb69c150f9709a05d69ad882bf578e92f6416",
+      "selection": "Byte-identical to historical dataset recovered in the November 29 research archive; original final R3 execution script not recovered.",
+      "matches_recovered_archive": true
+    },
+    {
+      "file": "data/historical/Random_50.csv",
+      "sha256": "14e047f8851a2d896b793538f6d43414dae67e048c1a48f7576605d3fc9da3da",
+      "selection": "Byte-identical to historical dataset recovered in the November 29 research archive; original final R3 execution script not recovered.",
+      "matches_recovered_archive": true
+    },
+    {
+      "file": "data/historical/Random_100.csv",
+      "sha256": "0bb74628002fab1a647b81339cf858e9b1db96b188f4af7891a21f68398c1ab0",
+      "selection": "Byte-identical to historical dataset recovered in the November 29 research archive; original final R3 execution script not recovered.",
+      "matches_recovered_archive": true
+    },
+    {
+      "file": "data/historical/Random_200.csv",
+      "sha256": "b99ad8ebcf7341a4c2c263488b4859672ed25e3c7403fe72313e6793b835846c",
+      "selection": "Byte-identical to historical dataset recovered in the November 29 research archive; original final R3 execution script not recovered.",
+      "matches_recovered_archive": true
+    },
+    {
+      "file": "data/historical/Random_300.csv",
+      "sha256": "7520240e5f25285137fe30c19ea26cce587cecdb5fc946989006923b6fdec6a7",
+      "selection": "Byte-identical to historical dataset recovered in the November 29 research archive; original final R3 execution script not recovered.",
+      "matches_recovered_archive": true
+    }
+  ],
+  "recovered_archive": {
+    "name": "PaperIII_R3_Reproduction.zip",
+    "sha256": "b0543f8510bd02ea1bdecf1599ad21a9d439bd214f15801aa2310abf82c101fc"
+  }
+}

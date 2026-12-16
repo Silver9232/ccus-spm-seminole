@@ -1,0 +1,97 @@
+{
+  "status": "static input equivalence checks passed; anonymized decks not simulated",
+  "original_simulator_version": "2026.04",
+  "physical_well_locations": 11,
+  "simulator_well_identifiers": 16,
+  "producers": 4,
+  "physical_injectors": 7,
+  "grid_dimensions": [
+    59,
+    58,
+    28
+  ],
+  "pillar_endpoints": 7080,
+  "property_checks": [
+    {
+      "file": "FIPNUM.GRDECL",
+      "check": "All active tokens unchanged except well identifiers where applicable",
+      "pass": true
+    },
+    {
+      "file": "GRID.GRDECL",
+      "check": "All non-COORD tokens unchanged; exact uniform horizontal translation; all Z coordinates unchanged",
+      "pass": true
+    },
+    {
+      "file": "PERMXMODINTOLAYER16.GRDECL",
+      "check": "All active tokens unchanged except well identifiers where applicable",
+      "pass": true
+    },
+    {
+      "file": "POROMODINTOLAYER16.GRDECL",
+      "check": "All active tokens unchanged except well identifiers where applicable",
+      "pass": true
+    },
+    {
+      "file": "PREDPRESS.GRDECL",
+      "check": "All active tokens unchanged except well identifiers where applicable",
+      "pass": true
+    },
+    {
+      "file": "PREDSGAS.GRDECL",
+      "check": "All active tokens unchanged except well identifiers where applicable",
+      "pass": true
+    },
+    {
+      "file": "PREDSWAT.GRDECL",
+      "check": "All active tokens unchanged except well identifiers where applicable",
+      "pass": true
+    },
+    {
+      "file": "SUMMARYFOAM.INC",
+      "check": "All active tokens unchanged except well identifiers where applicable",
+      "pass": true
+    }
+  ],
+  "rendered_cases": [
+    {
+      "case_id": "LHS_200_003",
+      "eight_include_paths_resolve": true,
+      "active_deck_tokens_match_after_inverse_identifier_replacement": true
+    },
+    {
+      "case_id": "LHS_200_133",
+      "eight_include_paths_resolve": true,
+      "active_deck_tokens_match_after_inverse_identifier_replacement": true
+    },
+    {
+      "case_id": "LHS_300_279",
+      "eight_include_paths_resolve": true,
+      "active_deck_tokens_match_after_inverse_identifier_replacement": true
+    },
+    {
+      "case_id": "LHS_300_282",
+      "eight_include_paths_resolve": true,
+      "active_deck_tokens_match_after_inverse_identifier_replacement": true
+    }
+  ],
+  "notes": [
+    "Exact decimal uniform horizontal translation was applied to COORD only; absolute original coordinates and offset are withheld. MAPAXES remains the original identity frame.",
+    "All comments were stripped, including export metadata. Deck title and well identifiers changed. All active nonidentifier, noncoordinate tokens preserved.",
+    "No fresh OPM Flow simulation executed. The supplied original diagnostic endpoints are comparison targets, not results from anonymized runs."
+  ],
+  "all_historical_inputs_rendered_in_temporary_directories": {
+    "LHS_50": 50,
+    "LHS_100": 100,
+    "LHS_200": 200,
+    "LHS_300": 300,
+    "Random_50": 50,
+    "Random_100": 100,
+    "Random_200": 200,
+    "Random_300": 300
+  },
+  "total_rendered_cases": 1300,
+  "field_endpoint_reader_checks": 4,
+  "field_endpoint_reader_checks_passed": 4,
+  "generic_example_regeneration_byte_matches": 4
+}

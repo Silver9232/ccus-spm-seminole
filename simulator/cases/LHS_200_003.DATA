@@ -1,0 +1,1235 @@
+
+RUNSPEC
+
+
+
+NOECHO
+
+TITLE
+GENERIC CO2 FOAM SAG SECTOR
+
+FIELD
+
+OIL
+GAS
+WATER
+
+FOAM
+
+
+
+
+
+
+
+START
+1 APR 2018 /
+
+
+
+
+DIMENS
+59 58 28 /
+
+WELLDIMS
+20  57  4  7 /
+
+REGDIMS
+2 5* 2 /
+
+UNIFOUT
+UNIFIN
+
+
+
+
+
+MESSAGES
+6* 2* 1000000 1000000 /
+
+SATOPTS
+HYSTER /
+
+TABDIMS
+2 /
+
+
+GRID
+
+INCLUDE
+'../include/GRID.GRDECL' /
+
+INCLUDE
+'../include/POROMODINTOLAYER16.GRDECL' /
+
+INCLUDE
+'../include/PERMXMODINTOLAYER16.GRDECL'  /
+
+MINVALUE
+PERMX 0.1 /
+/
+
+COPY
+PERMX PERMY /
+PERMX PERMZ /
+/
+
+MULTIPLY
+PERMY  0.7  1 59  1 58  1 28 /
+/
+
+MULTIPLY
+PERMZ 0.16  1 59  1 58   1  1 /
+PERMZ 0.6   1 59  1 58   2  2 /
+PERMZ 0.16  1 59  1 58   3  3 /
+PERMZ 0.6   1 59  1 58   4  5 /
+PERMZ 0.16  1 59  1 58   6  6 /
+PERMZ 0.6   1 59  1 58   7  8 /
+PERMZ 0.16  1 59  1 58   9  9 /
+PERMZ 0.6   1 59  1 58  10 11 /
+PERMZ 0.16  1 59  1 58  12 12 /
+PERMZ 0.6   1 59  1 58  13 13 /
+PERMZ 0.16  1 59  1 58  14 14 /
+PERMZ 0.6   1 59  1 58  15 16 /
+PERMZ 0.16  1 59  1 58  17 17 /
+PERMZ 0.6   1 59  1 58  18 20 /
+PERMZ 0.16  1 59  1 58  21 21 /
+PERMZ 0.6   1 59  1 58  22 22 /
+PERMZ 0.16  1 59  1 58  23 23 /
+PERMZ 0.6   1 59  1 58  24 24 /
+PERMZ 0.16  1 59  1 58  25 25 /
+PERMZ 0.6   1 59  1 58  26 26 /
+PERMZ 0.16  1 59  1 58  27 27 /
+PERMZ 0.6   1 59  1 58  28 28 /
+/
+
+GRIDFILE
+0 1 /
+
+INIT
+
+MINPV
+1 /
+
+
+
+
+
+
+
+
+
+
+
+
+
+EDIT
+
+
+MULTIPLY
+PORV  7.5  17 25  38 46    4  4 /
+PORV  7.5  17 25  38 46    7  7 /
+PORV  7.5  17 25  38 46    8  8 /
+PORV  7.5  17 25  38 46   10 10 /
+PORV  7.5  17 25  38 46   11 11 /
+PORV  7.5  17 25  38 46   16 16 /
+/
+
+
+MULTIPLY
+TRANX  0.01  17 25  38 38   1  28 /
+TRANX  0.01  25 25  38 46   1  28 /
+TRANY  0.01  17 25  38 38   1  28 /
+TRANY  0.01  25 25  38 46   1  28 /
+/
+
+
+MULTIPLY
+TRANX  0.01  25 25   9 17   1  28 /
+TRANY  0.01  25 25   9 17   1  28 /
+/
+
+
+MULTIPLY
+PORV  5  34  59  30  38   4   4 /
+PORV  5  34  59  30  38   7   7 /
+PORV  5  34  59  30  38   8   8 /
+PORV  5  34  59  30  38  10  10 /
+PORV  5  34  59  30  38  11  11 /
+PORV  5  34  59  30  38  16  16 /
+/
+
+
+MULTIPLY
+
+TRANX  0.2  34 59  30  39  1  16 /
+TRANY  0.2  34 59  30  39  1  16 /
+/
+
+
+MULTIPLY
+PORV  5  34  59  40  54   4   4 /
+PORV  5  34  59  40  54   7   7 /
+PORV  5  34  59  40  54   8   8 /
+PORV  5  34  59  40  54  10  10 /
+PORV  5  34  59  40  54  11  11 /
+PORV  5  34  59  40  54  16  16 /
+/
+
+
+MULTIPLY
+
+TRANX  0.9   34 59  40  54  1  16 /
+TRANY  0.9   34 59  40  54  1  16 /
+/
+
+
+MULTIPLY
+
+TRANX  0.2  19 32  25  31  1  16 /
+TRANY  0.2  19 32  25  31  1  16 /
+/
+
+
+
+
+
+MULTIPLY
+PORV  50  15  22  23  31  18  28 /
+/
+
+
+MULTIPLY
+TRANX  50  15  22  23  31  18  28 /
+TRANY  50  15  22  23  31  18  28 /
+/
+
+
+MULTIPLY
+PORV  5  15  22   9  15  18  28 /
+/
+
+
+MULTIPLY
+TRANX  5  15  22   9  15  18  28 /
+TRANY  5  15  22   9  15  18  28 /
+/
+
+
+MULTIPLY
+PORV  5  39  45  36  42  18  28 /
+/
+
+
+MULTIPLY
+TRANX  5  39  45  36  42  18  28 /
+TRANY  5  39  45  36  42  18  28 /
+/
+
+
+MULTIPLY
+
+PORV  0.1  33  42  40  54  18  28 /
+/
+
+
+MULTIPLY
+
+TRANX  1  23 32  30  39  18  28 /
+TRANY  1  23 32  30  39  18  28 /
+/
+
+
+MULTIPLY
+PORV  0.1  1  19  1  11  18  28 /
+/
+
+
+MULTIPLY
+TRANX  0.5  1  19  1  11  18  28 /
+TRANY  0.5  1  19  1  11  18  28 /
+/
+
+
+MULTIPLY
+
+TRANX  1.5   5 14  25  30  18  28 /
+TRANY  1.5   5 14  25  30  18  28 /
+/
+
+
+
+
+
+
+MULTIPLY
+TRANX  2  19 32  25  31   8  8 /
+TRANY  2  19 32  25  31   8  8 /
+/
+
+
+MULTIPLY
+TRANX  2   5 14  25  30   8  8 /
+TRANY  2   5 14  25  30   8  8 /
+/
+
+
+PROPS
+
+NCOMPS
+6 /
+
+EOS
+PR /
+
+RTEMP
+104 /
+
+STCOND
+60   14.696  /
+
+CNAMES
+CO2 N2C1 H2SC2C3 C4C5C6 PC1 PC2 /
+
+TCRIT
+547.6 340.6 610.9 827.1 1374.3 1324.7 /
+
+PCRIT
+1069.9 663.8 706.3 509.8 323.0 248.9 /
+
+VCRIT
+1.506 1.583 2.625 4.719 8.746 19.607 /
+
+MW
+44.01 16.29 36.19 70.01 148.24 374.21 /
+
+ACF
+0.2250 0.0086 0.1202 0.2278 0.4133 0.9618 /
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+BIC
+0.1029
+0.1285	0.0029
+0.1156	0.0136	0.0040
+0.1001	0.0327	0.0164	0.0044
+0.1146	0.0685	0.0447	0.0229	0.0075
+/
+
+
+
+
+
+
+DENSITY
+1* 62.4 1* /
+
+PVTW
+3400 1* 1.6E-6 0.75 /
+
+ROCK
+3400 10E-6 /
+
+STONE
+
+SWFN
+
+0.100	0	0
+0.200	0.00001	0
+0.235	0.044	0
+0.270	0.101	0
+0.305	0.165	0
+0.340	0.233	0
+0.375	0.305	0
+0.410	0.379	0
+0.445	0.456	0
+0.480	0.536	0
+0.515	0.617	0
+0.550	0.700	0
+1.000	1	0  /
+
+
+0.100	0	0
+0.350	0.00001	0
+0.370	0.007	0
+0.390	0.028	0
+0.410	0.063	0
+0.430	0.112	0
+0.450	0.175	0
+0.470	0.252	0
+0.490	0.343	0
+0.510	0.448	0
+0.530	0.567	0
+0.550	0.700	0
+1.000	1	0  /
+
+SGFN
+0.000	0	0
+0.300	0	0
+0.310	0.018	0
+0.345	0.082	0
+0.380	0.145	0
+0.415	0.209	0
+0.450	0.273	0
+0.583	0.515	0
+0.717	0.758	0
+0.850	1.000	0 /
+
+0.000	0	0
+0.300	0	0
+0.310	0.018	0
+0.330	0.055	0
+0.350	0.091	0
+0.370	0.127	0
+0.390	0.164	0
+0.410	0.200	0
+0.430	0.236	0
+0.450	0.273	0
+0.583	0.515	0
+0.717	0.758	0
+0.850	1.000	0 /
+
+
+SOF3
+0.000	0	 0
+0.050	0	 0
+0.183	0	 0.110
+0.317	0	 0.220
+0.450	0	 0.329
+0.485	0.000002 0.358
+0.520	0.0001	 0.387
+0.555	0.0005	 0.416
+0.590	0.002	 0.445
+0.625	0.006	 0.474
+0.660	0.015    0.502
+0.695	0.033	 0.531
+0.730	0.065	 0.560
+0.765	0.118	 0.589
+0.800	0.199	 0.618
+0.900	0.700	 0.700  /
+
+0	0	   0
+0.050	0	   0
+0.183	0	   0.110
+0.317	0	   0.220
+0.450	0	   0.329
+0.470	0.0000001  0.334
+0.490	0.0000039  0.341
+0.510	0.00003	   0.379
+0.530	0.0001	   0.395
+0.550	0.0004	   0.412
+0.570	0.001	   0.428
+0.590	0.002	   0.445
+0.610	0.004	   0.461
+0.630	0.007	   0.478
+0.650	0.012	   0.494
+0.800	0.199	   0.618
+0.900	0.700	   0.700  /
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+EHYSTR
+1* 2 1* 1* KR 1* 1* OIL /
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+CREFW
+1.6E-6 1.6E-6 /
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+PVDG
+14.700	211.416	0.01070
+ 500.0	5.92420	0.01270
+1000.0	2.85060	0.01340
+1200.0	2.34410	0.01360
+1500.0	1.84570	0.01450
+1800.0	1.52020	0.01530
+2000.0	1.36020	0.01590
+2302.3	1.17510	0.01700
+2500.0	1.10250	0.01770
+3000.0	0.98030	0.01950
+3500.0	0.91160	0.02140
+4000.0	0.86210	0.02320
+4500.0	0.82240	0.02500
+4800.0	0.80320	0.02610
+/
+
+PVDS
+14.700	233.214	0.01100
+ 500.0	5.60220	0.01200
+1000.0	2.53100	0.01300
+1200.0	2.03540	0.01400
+1500.0	1.55930	0.01600
+1800.0	1.26570	0.01800
+2000.0	1.12960	0.01900
+2302.3	0.98030	0.02200
+2500.0	0.90850	0.02300
+3000.0	0.78070	0.02700
+3500.0	0.69940	0.03100
+4000.0	0.64300	0.03400
+4500.0	0.60170	0.03700
+4800.0	0.58170	0.03800
+/
+
+PVTO
+0.0000	  14.7	1.0348	0.310 /
+0.1176	 500.0	1.1017	0.295 /
+0.2226	1000.0	1.1478	0.274 /
+0.2677	1200.0	1.1677	0.264 /
+0.3414	1500.0	1.1997	0.249 /
+0.4215	1800.0	1.2350	0.234 /
+0.4790	2000.0	1.2600	0.224 /
+0.5728	2302.3	1.3010	0.208 /
+0.6341	2500.0	1.3278	0.200 /
+0.7893	3000.0	1.3956	0.187 /
+0.9444	3500.0	1.4634	0.175 /
+1.0995	4000.0	1.5312	0.167 /
+1.2547	4500.0	1.5991	0.159 /
+1.3478	4800.0	1.6398	0.155
+5500.0	1.6305	0.165 /
+/
+
+FOAMROCK
+1 2000 /
+1 2000 /
+
+FOAMMOB
+0.00   1.0
+0.01   0.5
+0.02   0.2
+0.03   0.1
+0.04   0.1 /
+
+FOAMADS
+0.00   0.00000
+0.01   0.00001
+0.02   0.00002
+0.03   0.00003
+0.04   0.00003 /
+0.00   0.00000
+0.01   0.00001
+0.02   0.00002
+0.03   0.00003
+0.04   0.00003 /
+
+SDENSITY
+0.1169088418 /
+
+
+REGIONS
+
+INCLUDE
+'../include/FIPNUM.GRDECL' /
+
+
+IMBNUM
+95816*1 /
+
+
+SATNUM
+95816*2 /
+
+
+SOLUTION
+
+INCLUDE
+'../include/PREDPRESS.GRDECL' /
+
+INCLUDE
+'../include/PREDSWAT.GRDECL' /
+
+INCLUDE
+'../include/PREDSGAS.GRDECL' /
+
+
+
+
+
+
+
+
+
+
+
+
+
+DATUM
+2047 /
+
+RPTRST
+WT1 WT2 GT1 GT2 FOAM FOAMMOB FOAMCNM PRESSURE SGAS SOIL SWAT VGAS VOIL VWAT/
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+SUMMARY
+
+RPTONLY
+
+INCLUDE
+'../include/SUMMARYFOAM.INC' /
+
+CGIR
+I07G /
+/
+
+WTIRWT1
+/
+WTPRWT1
+/
+
+WTIRWT2
+/
+WTPRWT2
+/
+
+WTIRGT1
+/
+WTPRGT1
+/
+
+WTIRGT2
+/
+WTPRGT2
+/
+
+
+SCHEDULE
+
+TUNING
+1 7 0.1 0.1 2 /
+/
+/
+
+RPTRST
+'BASIC=2' WT1 WT2 GT1 GT2 FOAM FOAMMOB FOAMCNM PRESSURE SGAS SOIL SWAT VGAS VOIL VWAT /
+
+
+WELSPECS
+P01   PROD  19  12 2047  OIL /
+P02   PROD  21  42 2047  OIL /
+P03   PROD  42  39 2047  OIL /
+
+I01W  WINJ   2  57 2047  WATER /
+I02W  WINJ   7   2 2047  WATER /
+I03W  WINJ  32   2 2047  WATER /
+I04W  WINJ   4  28 2047  WATER /
+I05W  WINJ  58  55 2047  WATER /
+I06W  WINJ  32  55 2047  WATER /
+
+I01G  GINJ   2  57 2047  GAS /
+I02G  GINJ   7   2 2047  GAS /
+I04G  GINJ   4  28 2047  GAS /
+I06G  GINJ  32  55 2047  GAS /
+
+P04   PROD 18  27  2047  OIL /
+I07W  WINJ 33 29 2047  WATER /
+I07G  GINJ 33 29 2047  GAS /
+
+/
+
+
+
+
+
+
+
+COMPDAT
+P01   2*   4   4  OPEN  2*  .725  1*  0  1*  Z /
+P01   2*   7   8  OPEN  2*  .725  1*  0  1*  Z /
+P01   2*  10  10  OPEN  2*  .725  1*  0  1*  Z /
+P01   2*  16  16  OPEN  2*  .725  1*  0  1*  Z /
+P01   2*  19  19  OPEN  2*  .725  1*  0  1*  Z /
+P01   2*  24  24  OPEN  2*  .725  1*  0  1*  Z /
+P01   2*  26  26  OPEN  2*  .725  1*  0  1*  Z /
+P01   2*  28  28  OPEN  2*  .725  1*  0  1*  Z /
+
+P02   2*   4   4  OPEN  2*  .725  1*  0  1*  Z /
+P02   2*   7   8  OPEN  2*  .725  1*  0  1*  Z /
+P02   2*  10  10  OPEN  2*  .725  1*  0  1*  Z /
+P02   2*  13  13  OPEN  2*  .725  1*  0  1*  Z /
+P02   2*  16  16  OPEN  2*  .725  1*  0  1*  Z /
+P02   2*  22  22  OPEN  2*  .725  1*  0  1*  Z /
+P02   2*  24  24  OPEN  2*  .725  1*  0  1*  Z /
+P02   2*  24  24  OPEN  2*  .725  1*  0  1*  Z /
+P02   2*  26  26  OPEN  2*  .725  1*  0  1*  Z /
+P02   2*  28  28  OPEN  2*  .725  1*  0  1*  Z /
+
+P03   2*   3   4  OPEN  2*  .725  1*  0  1*  Z /
+P03   2*   7   8  OPEN  2*  .725  1*  0  1*  Z /
+P03   2*  10  11  OPEN  2*  .725  1*  0  1*  Z /
+P03   2*  13  13  OPEN  2*  .725  1*  0  1*  Z /
+P03   2*  15  15  OPEN  2*  .725  1*  0  1*  Z /
+P03   2*  22  22  OPEN  2*  .725  1*  0  1*  Z /
+P03   2*  24  24  OPEN  2*  .725  1*  0  1*  Z /
+P03   2*  28  28  OPEN  2*  .725  1*  0  1*  Z /
+
+I01W  2*   4   4  OPEN  2*  .725  1*  0  1*  Z /
+I01W  2*   7  16  OPEN  2*  .725  1*  0  1*  Z /
+
+I02W  2*   3   4  OPEN  2*  .725  1*  0  1*  Z /
+I02W  2*   7  11  OPEN  2*  .725  1*  0  1*  Z /
+I02W  2*  15  16  OPEN  2*  .725  1*  0  1*  Z /
+I02W  2*  18  19  OPEN  2*  .725  1*  0  1*  Z /
+
+I03W  2*   2   2  OPEN  2*  .725  1*  0  1*  Z /
+I03W  2*   4   4  OPEN  2*  .725  1*  0  1*  Z /
+I03W  2*   7  10  OPEN  2*  .725  1*  0  1*  Z /
+I03W  2*  13  13  OPEN  2*  .725  1*  0  1*  Z /
+I03W  2*  16  16  OPEN  2*  .725  1*  0  1*  Z /
+
+I04W  2*   2   4  OPEN  2*  .725  1*  0  1*  Z /
+I04W  2*   7   8  OPEN  2*  .725  1*  0  1*  Z /
+I04W  2*  10  11  OPEN  2*  .725  1*  0  1*  Z /
+I04W  2*  16  16  OPEN  2*  .725  1*  0  1*  Z /
+I04W  2*  22  22  OPEN  2*  .725  1*  0  1*  Z /
+I04W  2*  24  24  OPEN  2*  .725  1*  0  1*  Z /
+I04W  2*  28  28  OPEN  2*  .725  1*  0  1*  Z /
+
+I05W  2*   4   4  OPEN  2*  .725  1*  0  1*  Z /
+I05W  2*   7   8  OPEN  2*  .725  1*  0  1*  Z /
+I05W  2*  10  11  OPEN  2*  .725  1*  0  1*  Z /
+
+I02G  2*   3   4  OPEN  2*  .725  1*  0  1*  Z /
+I02G  2*   7  11  OPEN  2*  .725  1*  0  1*  Z /
+I02G  2*  15  16  OPEN  2*  .725  1*  0  1*  Z /
+I02G  2*  18  19  OPEN  2*  .725  1*  0  1*  Z /
+I02G  2*  22  22  OPEN  2*  .725  1*  0  1*  Z /
+I02G  2*  24  24  OPEN  2*  .725  1*  0  1*  Z /
+I02G  2*  26  26  OPEN  2*  .725  1*  0  1*  Z /
+I02G  2*  28  28  OPEN  2*  .725  1*  0  1*  Z /
+
+I04G  2*   2   4  OPEN  2*  .725  1*  0  1*  Z /
+I04G  2*   7   8  OPEN  2*  .725  1*  0  1*  Z /
+I04G  2*  10  11  OPEN  2*  .725  1*  0  1*  Z /
+I04G  2*  16  16  OPEN  2*  .725  1*  0  1*  Z /
+I04G  2*  22  22  OPEN  2*  .725  1*  0  1*  Z /
+I04G  2*  24  24  OPEN  2*  .725  1*  0  1*  Z /
+I04G  2*  28  28  OPEN  2*  .725  1*  0  1*  Z /
+
+I06G  2*   7   8  OPEN  2*  .725  1*  0  1*  Z /
+I06G  2*  10  10  OPEN  2*  .725  1*  0  1*  Z /
+I06G  2*  13  13  OPEN  2*  .725  1*  0  1*  Z /
+I06G  2*  16  16  OPEN  2*  .725  1*  0  1*  Z /
+I06G  2*  19  19  OPEN  2*  .725  1*  0  1*  Z /
+I06G  2*  22  22  OPEN  2*  .725  1*  0  1*  Z /
+I06G  2*  24  24  OPEN  2*  .725  1*  0  1*  Z /
+I06G  2*  26  26  OPEN  2*  .725  1*  0  1*  Z /
+I06G  2*  28  28  OPEN  2*  .725  1*  0  1*  Z /
+
+I06W  2*   7   8  OPEN  2*  .725  1*  0  1*  Z /
+I06W  2*  10  10  OPEN  2*  .725  1*  0  1*  Z /
+I06W  2*  13  13  OPEN  2*  .725  1*  0  1*  Z /
+I06W  2*  16  16  OPEN  2*  .725  1*  0  1*  Z /
+I06W  2*  19  19  OPEN  2*  .725  1*  0  1*  Z /
+I06W  2*  22  22  OPEN  2*  .725  1*  0  1*  Z /
+I06W  2*  24  24  OPEN  2*  .725  1*  0  1*  Z /
+I06W  2*  26  26  OPEN  2*  .725  1*  0  1*  Z /
+I06W  2*  28  28  OPEN  2*  .725  1*  0  1*  Z /
+
+I01G  2*   1  28  OPEN  2*  .725  1*  0  1*  Z /
+
+P04 2*  4 5    OPEN  2*  .725  1*  0  1*  Z /
+P04 2*  7 8    OPEN  2*  .725  1*  0  1*  Z /
+P04 2*  10 11  OPEN  2*  .725  1*  0  1*  Z /
+P04 2*  15 16  OPEN  2*  .725  1*  0  1*  Z /
+P04 2*  18 18  OPEN  2*  .725  1*  0  1*  Z /
+P04 2*  19 19  OPEN  2*  .725  1*  0  1*  Z /
+P04 2*  24 24  OPEN  2*  .725  1*  0  1*  Z /
+P04 2*  28 28  OPEN  2*  .725  1*  0  1*  Z /
+
+I07W  2*  2 5    OPEN  2*  .725  1*  0  1*  Z /
+I07W  2*  7 8    OPEN  2*  .725  1*  0  1*  Z /
+I07W  2*  10 11  OPEN  2*  .725  1*  0  1*  Z /
+I07W  2*  15 16  OPEN  2*  .725  1*  0  1*  Z /
+I07W  2*  18 18  OPEN  2*  .725  1*  0  1*  Z /
+I07W  2*  19 19  OPEN  2*  .725  1*  0  1*  Z /
+I07W  2*  20 20  OPEN  2*  .725  1*  0  1*  Z /
+I07W  2*  22 22  OPEN  2*  .725  1*  0  1*  Z /
+I07W  2*  24 24  OPEN  2*  .725  1*  0  1*  Z /
+I07W  2*  28 28  OPEN  2*  .725  1*  0  1*  Z /
+
+I07G  2*   2 5  OPEN  2*  .725  1*  0  1*  Z /
+I07G  2*  7 8  OPEN  2*  .725  1*  0  1*  Z /
+I07G  2*  10 11  OPEN  2* .725  1*  0  1*  Z /
+I07G  2*  15 16 OPEN  2*  .725  1*  0  1*  Z /
+I07G  2*  18 18  OPEN  2*  .725  1*  0  1*  Z /
+I07G  2*  19 19  OPEN  2*  .725  1*  0  1*  Z /
+I07G  2*  20 20  OPEN  2*  .725  1*  0  1*  Z /
+I07G  2*  22 22  OPEN  2*  .725  1*  0  1*  Z /
+I07G  2*  24 24  OPEN  2*  .725  1*  0  1*  Z /
+I07G  2*  28 28  OPEN  2*  .725  1*  0  1*  Z /
+/
+
+
+
+
+WCONPROD
+P01  OPEN  LRAT  3*  200  1*  1000  /
+P02  OPEN  LRAT  3*   80  1*  1000  /
+P04  OPEN  LRAT  3*  210  1*  1000  /
+P03  OPEN  LRAT  3*   65  1*  1000  /
+/
+
+
+WCONINJE
+I01W WATER SHUT RATE     0 1* 4000 /
+I02W WATER OPEN RATE    60 1* 4000 /
+I03W WATER OPEN RATE    60 1* 4000 /
+I04W WATER OPEN RATE   100 1* 4000 /
+I07W WATER OPEN RATE   330 1* 4000 /
+I05W WATER OPEN RATE     7 1* 4000 /
+I06W WATER OPEN RATE   160 1*  4000 /
+/
+
+
+WCONINJE
+I01G GAS OPEN RATE 230 1* 4000 /
+I02G GAS SHUT RATE   0 1* 4000 /
+I04G GAS SHUT RATE   0 1* 4000 /
+I07G GAS SHUT RATE   0 1* 4000 /
+I06G GAS SHUT RATE   0 1* 4000 /
+/
+
+
+
+
+
+
+
+
+
+
+/
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+WPIMULT
+P01    0.95 /
+P02    0.17 /
+P04    1.5  /
+P03    0.4  /
+
+I07W   10   /
+I07G   10   /
+/
+
+
+
+DATES
+ 2 APR 2018 /
+
+
+
+
+
+ 1 AUG 2018 /
+/
+
+
+
+
+WCONINJE
+I07W WATER SHUT RATE    0 1* 1* /
+I07G   GAS OPEN RATE 1000 1* 1* /
+/
+
+DATES
+2 AUG 2018 /
+
+
+
+
+ 1 NOV 2018 /
+/
+
+
+
+
+WCONINJE
+I07W WATER OPEN RATE  500 1* 1* /
+I07G   GAS SHUT RATE    0 1* 1* /
+/
+
+DATES
+ 2 NOV 2018 /
+
+
+
+
+ 1 FEB 2019 /
+/
+
+
+
+
+WCONINJE
+I07W WATER SHUT RATE    0 1* 1* /
+I07G   GAS OPEN RATE 1000 1* 1* /
+/
+
+DATES
+ 2 FEB 2019 /
+
+
+
+
+ 1 MAY 2019 /
+/
+
+
+
+
+
+
+
+
+WFOAM
+'I07G'  1.63/
+/
+
+
+
+WCONINJE
+I07W WATER OPEN RATE  283 1* 1* /
+I07G   GAS SHUT RATE 1432 1* 1* /
+/
+
+TSTEP
+10 /
+
+WCONINJE
+I07W WATER SHUT RATE  283 1* 1* /
+I07G   GAS OPEN RATE 1432 1* 1* /
+/
+
+TSTEP
+20 /
+
+
+
+WCONINJE
+I07W WATER OPEN RATE  283 1* 1* /
+I07G   GAS SHUT RATE 1432 1* 1* /
+/
+
+TSTEP
+10 /
+
+WCONINJE
+I07W WATER SHUT RATE  283 1* 1* /
+I07G   GAS OPEN RATE 1432 1* 1* /
+/
+
+TSTEP
+20 /
+
+
+
+WCONINJE
+I07W WATER OPEN RATE  283 1* 1* /
+I07G   GAS SHUT RATE 1432 1* 1* /
+/
+
+TSTEP
+10 /
+
+WCONINJE
+I07W WATER SHUT RATE  283 1* 1* /
+I07G   GAS OPEN RATE 1432 1* 1* /
+/
+
+TSTEP
+20 /
+
+
+
+WCONINJE
+I07W WATER OPEN RATE  283 1* 1* /
+I07G   GAS SHUT RATE 1432 1* 1* /
+/
+
+TSTEP
+10 /
+
+WCONINJE
+I07W WATER SHUT RATE  283 1* 1* /
+I07G   GAS OPEN RATE 1432 1* 1* /
+/
+
+TSTEP
+20 /
+
+
+
+WCONINJE
+I07W WATER OPEN RATE  283 1* 1* /
+I07G   GAS SHUT RATE 1432 1* 1* /
+/
+
+TSTEP
+10 /
+
+WCONINJE
+I07W WATER SHUT RATE  283 1* 1* /
+I07G   GAS OPEN RATE 1432 1* 1* /
+/
+
+TSTEP
+20 /
+
+
+
+WCONINJE
+I07W WATER OPEN RATE  283 1* 1* /
+I07G   GAS SHUT RATE 1432 1* 1* /
+/
+
+TSTEP
+10 /
+
+WCONINJE
+I07W WATER SHUT RATE  283 1* 1* /
+I07G   GAS OPEN RATE 1432 1* 1* /
+/
+
+TSTEP
+20 /
+
+
+
+WCONINJE
+I07W WATER OPEN RATE  283 1* 1* /
+I07G   GAS SHUT RATE 1432 1* 1* /
+/
+
+TSTEP
+10 /
+
+WCONINJE
+I07W WATER SHUT RATE  283 1* 1* /
+I07G   GAS OPEN RATE 1432 1* 1* /
+/
+
+TSTEP
+20 /
+
+
+
+WCONINJE
+I07W WATER OPEN RATE  283 1* 1* /
+I07G   GAS SHUT RATE 1432 1* 1* /
+/
+
+TSTEP
+10 /
+
+WCONINJE
+I07W WATER SHUT RATE  283 1* 1* /
+I07G   GAS OPEN RATE 1432 1* 1* /
+/
+
+TSTEP
+20 /
+
+
+
+WCONINJE
+I07W WATER OPEN RATE  283 1* 1* /
+I07G   GAS SHUT RATE 1432 1* 1* /
+/
+
+TSTEP
+10 /
+
+WCONINJE
+I07W WATER SHUT RATE  283 1* 1* /
+I07G   GAS OPEN RATE 1432 1* 1* /
+/
+
+TSTEP
+20 /
+
+
+
+WCONINJE
+I07W WATER OPEN RATE  283 1* 1* /
+I07G   GAS SHUT RATE 1432 1* 1* /
+/
+
+TSTEP
+10 /
+
+WCONINJE
+I07W WATER SHUT RATE  283 1* 1* /
+I07G   GAS OPEN RATE 1432 1* 1* /
+/
+
+TSTEP
+20 /
+
+
+
+WCONINJE
+I07W WATER OPEN RATE  283 1* 1* /
+I07G   GAS SHUT RATE 1432 1* 1* /
+/
+
+TSTEP
+10 /
+
+WCONINJE
+I07W WATER SHUT RATE  283 1* 1* /
+I07G   GAS OPEN RATE 1432 1* 1* /
+/
+
+TSTEP
+20 /
+
+
+
+WCONINJE
+I07W WATER OPEN RATE  283 1* 1* /
+I07G   GAS SHUT RATE 1432 1* 1* /
+/
+
+TSTEP
+10 /
+
+WCONINJE
+I07W WATER SHUT RATE  283 1* 1* /
+I07G   GAS OPEN RATE 2000 1* 1* /
+/
+
+TSTEP
+20 /
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+END

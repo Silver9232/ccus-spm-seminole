@@ -1,0 +1,10 @@
+Assessment,Sampling design,Dataset size,Fitting cases,Evaluation cases,Evaluation protocol
+Flagged observation treatment ,LHS,"200, 300","144, 216¹","20, 30",Five repeated partitions
+Independent dataset sizes,LHS,"50, 100, 200, 300","40, 80, 160, 240","10, 20, 40, 60",5 × 5-fold CV
+Nested training subsets,LHS,300,"40, 80, 160, 240",60,5 × 5-fold CV
+Repeated matched references ,Random and LHS,300 each,"162, 189, 216, 243",60²,Five repeated partitions
+Fixed common references,Random and LHS,300 each,"228, 216","30, 60²",Five development refits
+Stacking assessment ,LHS,300,"189, 216, 243","81, 54, 27 test; 30 validation",Five repeated partitions
+MLP hyperparameter sensitivity,LHS,"50, 300","40, 240","10, 60",5 × 5-fold CV
+Hybrid hyperparameter tuning ,LHS,300,216,30,5 × 10-fold outer CV
+Comparative learner assessment,Random and LHS,300 each,216,30,5 × 10-fold outer CV

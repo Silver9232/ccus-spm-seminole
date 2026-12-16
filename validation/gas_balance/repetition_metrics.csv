@@ -1,0 +1,31 @@
+experiment,design,config,seed,partition,target,model,n_eval,rmse,r2
+gas_balance,LHS,qg_only,7,evaluation,Gas Retained,OLS,300,1724.8469253812189,0.9989693361997789
+gas_balance,LHS,qg_only,8,evaluation,Gas Retained,OLS,300,1719.0109453401308,0.9989762988555186
+gas_balance,LHS,qg_only,10,evaluation,Gas Retained,OLS,300,1712.6299205489124,0.9989838847739373
+gas_balance,LHS,qg_only,21,evaluation,Gas Retained,OLS,300,1699.1499350110726,0.9989998173621549
+gas_balance,LHS,qg_only,42,evaluation,Gas Retained,OLS,300,1700.4837270335042,0.998998246507001
+gas_balance,LHS,quadratic,7,evaluation,Gas Produced Volume,Quadratic,300,282.5685939195068,0.9924654264368734
+gas_balance,LHS,quadratic,7,evaluation,Retention Fraction,Quadratic,300,0.0005446953816510035,0.9997296024173812
+gas_balance,LHS,quadratic,8,evaluation,Gas Produced Volume,Quadratic,300,282.8836114884471,0.9924486174485985
+gas_balance,LHS,quadratic,8,evaluation,Retention Fraction,Quadratic,300,0.0005412266147569034,0.9997330353807121
+gas_balance,LHS,quadratic,10,evaluation,Gas Produced Volume,Quadratic,300,282.51704540428125,0.9924681752253882
+gas_balance,LHS,quadratic,10,evaluation,Retention Fraction,Quadratic,300,0.0005621332726719339,0.9997120122581128
+gas_balance,LHS,quadratic,21,evaluation,Gas Produced Volume,Quadratic,300,274.8093014232774,0.9928735416284419
+gas_balance,LHS,quadratic,21,evaluation,Retention Fraction,Quadratic,300,0.0005347889438303101,0.9997393484817906
+gas_balance,LHS,quadratic,42,evaluation,Gas Produced Volume,Quadratic,300,288.42907984022327,0.9921496506236862
+gas_balance,LHS,quadratic,42,evaluation,Retention Fraction,Quadratic,300,0.0005680345113360454,0.9997059339666513
+gas_balance,Random,qg_only,7,evaluation,Gas Retained,OLS,300,1793.6939164953494,0.9989124485405579
+gas_balance,Random,qg_only,8,evaluation,Gas Retained,OLS,300,1795.2756934788017,0.9989105295705907
+gas_balance,Random,qg_only,10,evaluation,Gas Retained,OLS,300,1808.4543087320187,0.9988944758696043
+gas_balance,Random,qg_only,21,evaluation,Gas Retained,OLS,300,1798.4231544330128,0.9989067061226902
+gas_balance,Random,qg_only,42,evaluation,Gas Retained,OLS,300,1795.6361521227493,0.9989100920350529
+gas_balance,Random,quadratic,7,evaluation,Gas Produced Volume,Quadratic,300,284.5504790460883,0.9917047140336147
+gas_balance,Random,quadratic,7,evaluation,Retention Fraction,Quadratic,300,0.0004960934914269942,0.9997871180878714
+gas_balance,Random,quadratic,8,evaluation,Gas Produced Volume,Quadratic,300,280.907841464706,0.9919157367858187
+gas_balance,Random,quadratic,8,evaluation,Retention Fraction,Quadratic,300,0.0005173764280054008,0.9997684605591961
+gas_balance,Random,quadratic,10,evaluation,Gas Produced Volume,Quadratic,300,281.3308955191673,0.9918913682550264
+gas_balance,Random,quadratic,10,evaluation,Retention Fraction,Quadratic,300,0.0004917532386095552,0.9997908267417054
+gas_balance,Random,quadratic,21,evaluation,Gas Produced Volume,Quadratic,300,283.00215761575396,0.9917947425286993
+gas_balance,Random,quadratic,21,evaluation,Retention Fraction,Quadratic,300,0.0004896657353262916,0.9997925988624974
+gas_balance,Random,quadratic,42,evaluation,Gas Produced Volume,Quadratic,300,287.5638307844199,0.9915280918055843
+gas_balance,Random,quadratic,42,evaluation,Retention Fraction,Quadratic,300,0.0005031420189726156,0.999781025834393

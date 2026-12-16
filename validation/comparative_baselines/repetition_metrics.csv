@@ -1,0 +1,41 @@
+experiment,design,config,seed,partition,target,model,n_eval,rmse,r2
+comparative,LHS,216,7,evaluation,Gas Retained,OLS,300,997.9935631682999,0.9996549584585577
+comparative,LHS,216,7,evaluation,Gas Retained,Quadratic,300,282.6450087510091,0.9999723243043399
+comparative,LHS,216,7,evaluation,Oil Produced Volume,OLS,300,64.62338453420942,0.9795321755359128
+comparative,LHS,216,7,evaluation,Oil Produced Volume,Quadratic,300,46.89060732995911,0.989223840770334
+comparative,LHS,216,8,evaluation,Gas Retained,OLS,300,989.7971410269784,0.9996606027688144
+comparative,LHS,216,8,evaluation,Gas Retained,Quadratic,300,282.7293352964913,0.9999723077879049
+comparative,LHS,216,8,evaluation,Oil Produced Volume,OLS,300,65.08973226362954,0.9792357019230137
+comparative,LHS,216,8,evaluation,Oil Produced Volume,Quadratic,300,47.168329114082994,0.9890958135564073
+comparative,LHS,216,10,evaluation,Gas Retained,OLS,300,983.22917543521,0.9996650920793941
+comparative,LHS,216,10,evaluation,Gas Retained,Quadratic,300,281.58111722870314,0.9999725322579408
+comparative,LHS,216,10,evaluation,Oil Produced Volume,OLS,300,64.53424149539264,0.9795886042005588
+comparative,LHS,216,10,evaluation,Oil Produced Volume,Quadratic,300,47.356173373701125,0.9890087904438863
+comparative,LHS,216,21,evaluation,Gas Retained,OLS,300,978.7522951468754,0.999668134969639
+comparative,LHS,216,21,evaluation,Gas Retained,Quadratic,300,275.0669278492591,0.9999737884526886
+comparative,LHS,216,21,evaluation,Oil Produced Volume,OLS,300,64.82877293182062,0.9794018656141982
+comparative,LHS,216,21,evaluation,Oil Produced Volume,Quadratic,300,47.16929510251333,0.9890953669251187
+comparative,LHS,216,42,evaluation,Gas Retained,OLS,300,988.9842314310671,0.9996611600263737
+comparative,LHS,216,42,evaluation,Gas Retained,Quadratic,300,288.2851936654674,0.999971208746056
+comparative,LHS,216,42,evaluation,Oil Produced Volume,OLS,300,65.49241234637199,0.9789779889799992
+comparative,LHS,216,42,evaluation,Oil Produced Volume,Quadratic,300,47.38343297350613,0.9889961330779555
+comparative,Random,216,7,evaluation,Gas Retained,OLS,300,1019.3799316518347,0.9996487427441972
+comparative,Random,216,7,evaluation,Gas Retained,Quadratic,300,286.7828722003377,0.9999721990545775
+comparative,Random,216,7,evaluation,Oil Produced Volume,OLS,300,64.94393220209977,0.9816266186216658
+comparative,Random,216,7,evaluation,Oil Produced Volume,Quadratic,300,45.31497473845889,0.9910546896408382
+comparative,Random,216,8,evaluation,Gas Retained,OLS,300,1018.9371500697366,0.9996490478246883
+comparative,Random,216,8,evaluation,Gas Retained,Quadratic,300,283.1543260673947,0.9999728981119129
+comparative,Random,216,8,evaluation,Oil Produced Volume,OLS,300,66.5806212283723,0.9806888732375503
+comparative,Random,216,8,evaluation,Oil Produced Volume,Quadratic,300,45.70049230280718,0.9909018375794338
+comparative,Random,216,10,evaluation,Gas Retained,OLS,300,1027.4212275078116,0.9996431791577512
+comparative,Random,216,10,evaluation,Gas Retained,Quadratic,300,283.1663802297335,0.999972895804355
+comparative,Random,216,10,evaluation,Oil Produced Volume,OLS,300,65.02051567547015,0.9815832603907245
+comparative,Random,216,10,evaluation,Oil Produced Volume,Quadratic,300,46.07994701646816,0.9907501248530842
+comparative,Random,216,21,evaluation,Gas Retained,OLS,300,1022.4136272237168,0.999646648935631
+comparative,Random,216,21,evaluation,Gas Retained,Quadratic,300,284.916420763206,0.9999725597473954
+comparative,Random,216,21,evaluation,Oil Produced Volume,OLS,300,65.12600157867783,0.9815234551964854
+comparative,Random,216,21,evaluation,Oil Produced Volume,Quadratic,300,45.227986635639546,0.9910890000962472
+comparative,Random,216,42,evaluation,Gas Retained,OLS,300,1032.3572646838138,0.9996397423749518
+comparative,Random,216,42,evaluation,Gas Retained,Quadratic,300,290.1924733706929,0.9999715340663107
+comparative,Random,216,42,evaluation,Oil Produced Volume,OLS,300,65.4989700265691,0.9813112235071876
+comparative,Random,216,42,evaluation,Oil Produced Volume,Quadratic,300,45.950093857218235,0.9908021836423851

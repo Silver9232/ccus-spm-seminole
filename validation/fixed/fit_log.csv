@@ -1,0 +1,221 @@
+experiment,design,config,seed,fold,partition,target,model,n_fit,seconds_fit_and_predict,convergence_warnings,warnings
+fixed,Random,30,1,1,evaluation,Gas Retained,MLP,228,0.021528045999957612,0,
+fixed,Random,30,1,1,evaluation,Gas Retained,GBR,228,0.054413536000083695,0,
+fixed,Random,30,1,1,evaluation,Gas Retained,RF,228,0.10816908599986164,0,
+fixed,Random,30,1,1,evaluation,Oil Produced Volume,MLP,228,0.066661293000152,1,"lbfgs failed to converge after 200 iteration(s) (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=200).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html"
+fixed,Random,30,1,1,evaluation,Oil Produced Volume,GBR,228,0.051975450999862005,0,
+fixed,Random,30,1,1,evaluation,Oil Produced Volume,RF,228,0.1080456919999051,0,
+fixed,Random,30,2,1,evaluation,Gas Retained,MLP,228,0.01486669900009474,0,
+fixed,Random,30,2,1,evaluation,Gas Retained,GBR,228,0.05524911399993471,0,
+fixed,Random,30,2,1,evaluation,Gas Retained,RF,228,0.10268228299992188,0,
+fixed,Random,30,2,1,evaluation,Oil Produced Volume,MLP,228,0.07734408600003917,1,"lbfgs failed to converge after 200 iteration(s) (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=200).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html"
+fixed,Random,30,2,1,evaluation,Oil Produced Volume,GBR,228,0.05307576799987146,0,
+fixed,Random,30,2,1,evaluation,Oil Produced Volume,RF,228,0.10382202300002064,0,
+fixed,Random,30,3,1,evaluation,Gas Retained,MLP,228,0.014763728000161791,0,
+fixed,Random,30,3,1,evaluation,Gas Retained,GBR,228,0.049354013000083796,0,
+fixed,Random,30,3,1,evaluation,Gas Retained,RF,228,0.13021755399995527,0,
+fixed,Random,30,3,1,evaluation,Oil Produced Volume,MLP,228,0.07332144600013635,1,"lbfgs failed to converge after 200 iteration(s) (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=200).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html"
+fixed,Random,30,3,1,evaluation,Oil Produced Volume,GBR,228,0.052592585999946095,0,
+fixed,Random,30,3,1,evaluation,Oil Produced Volume,RF,228,0.10147358999984135,0,
+fixed,Random,30,4,1,evaluation,Gas Retained,MLP,228,0.01577433500006009,0,
+fixed,Random,30,4,1,evaluation,Gas Retained,GBR,228,0.05342464499995003,0,
+fixed,Random,30,4,1,evaluation,Gas Retained,RF,228,0.10239553600013096,0,
+fixed,Random,30,4,1,evaluation,Oil Produced Volume,MLP,228,0.07077361599999676,1,"lbfgs failed to converge after 200 iteration(s) (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=200).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html"
+fixed,Random,30,4,1,evaluation,Oil Produced Volume,GBR,228,0.055881881000004796,0,
+fixed,Random,30,4,1,evaluation,Oil Produced Volume,RF,228,0.10404960000005303,0,
+fixed,Random,30,5,1,evaluation,Gas Retained,MLP,228,0.017618465999930777,0,
+fixed,Random,30,5,1,evaluation,Gas Retained,GBR,228,0.049891148999904544,0,
+fixed,Random,30,5,1,evaluation,Gas Retained,RF,228,0.09908724699994309,0,
+fixed,Random,30,5,1,evaluation,Oil Produced Volume,MLP,228,0.0653265379999084,1,"lbfgs failed to converge after 200 iteration(s) (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=200).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html"
+fixed,Random,30,5,1,evaluation,Oil Produced Volume,GBR,228,0.04961150999997699,0,
+fixed,Random,30,5,1,evaluation,Oil Produced Volume,RF,228,0.10256816499986599,0,
+fixed,LHS,30,1,1,evaluation,Gas Retained,MLP,228,0.022736902999895392,0,
+fixed,LHS,30,1,1,evaluation,Gas Retained,GBR,228,0.05470798300007118,0,
+fixed,LHS,30,1,1,evaluation,Gas Retained,RF,228,0.0960749799999121,0,
+fixed,LHS,30,1,1,evaluation,Oil Produced Volume,MLP,228,0.07007554599999821,1,"lbfgs failed to converge after 200 iteration(s) (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=200).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html"
+fixed,LHS,30,1,1,evaluation,Oil Produced Volume,GBR,228,0.05214034300001913,0,
+fixed,LHS,30,1,1,evaluation,Oil Produced Volume,RF,228,0.10159672200006753,0,
+fixed,LHS,30,2,1,evaluation,Gas Retained,MLP,228,0.014404024999976173,0,
+fixed,LHS,30,2,1,evaluation,Gas Retained,GBR,228,0.04828810100002556,0,
+fixed,LHS,30,2,1,evaluation,Gas Retained,RF,228,0.09871025600000394,0,
+fixed,LHS,30,2,1,evaluation,Oil Produced Volume,MLP,228,0.07205689600004916,1,"lbfgs failed to converge after 200 iteration(s) (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=200).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html"
+fixed,LHS,30,2,1,evaluation,Oil Produced Volume,GBR,228,0.04908533899993017,0,
+fixed,LHS,30,2,1,evaluation,Oil Produced Volume,RF,228,0.09907720899991546,0,
+fixed,LHS,30,3,1,evaluation,Gas Retained,MLP,228,0.016653057999974408,0,
+fixed,LHS,30,3,1,evaluation,Gas Retained,GBR,228,0.04743491199997152,0,
+fixed,LHS,30,3,1,evaluation,Gas Retained,RF,228,0.09415504300000066,0,
+fixed,LHS,30,3,1,evaluation,Oil Produced Volume,MLP,228,0.0723767179999868,1,"lbfgs failed to converge after 200 iteration(s) (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=200).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html"
+fixed,LHS,30,3,1,evaluation,Oil Produced Volume,GBR,228,0.049019757999985814,0,
+fixed,LHS,30,3,1,evaluation,Oil Produced Volume,RF,228,0.09797671899991656,0,
+fixed,LHS,30,4,1,evaluation,Gas Retained,MLP,228,0.02062867599988749,0,
+fixed,LHS,30,4,1,evaluation,Gas Retained,GBR,228,0.04922547699993629,0,
+fixed,LHS,30,4,1,evaluation,Gas Retained,RF,228,0.09675384599995596,0,
+fixed,LHS,30,4,1,evaluation,Oil Produced Volume,MLP,228,0.06957128500016552,1,"lbfgs failed to converge after 200 iteration(s) (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=200).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html"
+fixed,LHS,30,4,1,evaluation,Oil Produced Volume,GBR,228,0.046930985000017245,0,
+fixed,LHS,30,4,1,evaluation,Oil Produced Volume,RF,228,0.09721444599995266,0,
+fixed,LHS,30,5,1,evaluation,Gas Retained,MLP,228,0.016492654000103357,0,
+fixed,LHS,30,5,1,evaluation,Gas Retained,GBR,228,0.054231157000003805,0,
+fixed,LHS,30,5,1,evaluation,Gas Retained,RF,228,0.09445955300020614,0,
+fixed,LHS,30,5,1,evaluation,Oil Produced Volume,MLP,228,0.07179409699983808,1,"lbfgs failed to converge after 200 iteration(s) (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=200).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html"
+fixed,LHS,30,5,1,evaluation,Oil Produced Volume,GBR,228,0.052132426999833115,0,
+fixed,LHS,30,5,1,evaluation,Oil Produced Volume,RF,228,0.09671377199993003,0,
+fixed,Random,60,1,1,evaluation,Gas Retained,MLP,216,0.015066349999869999,0,
+fixed,Random,60,1,1,evaluation,Gas Retained,GBR,216,0.05587389400011489,0,
+fixed,Random,60,1,1,evaluation,Gas Retained,RF,216,0.09680436500002543,0,
+fixed,Random,60,1,1,evaluation,Oil Produced Volume,MLP,216,0.06496790400001373,1,"lbfgs failed to converge after 200 iteration(s) (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=200).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html"
+fixed,Random,60,1,1,evaluation,Oil Produced Volume,GBR,216,0.05148078000001988,0,
+fixed,Random,60,1,1,evaluation,Oil Produced Volume,RF,216,0.09996154000009483,0,
+fixed,Random,60,2,1,evaluation,Gas Retained,MLP,216,0.014585830999976679,0,
+fixed,Random,60,2,1,evaluation,Gas Retained,GBR,216,0.04980609899985211,0,
+fixed,Random,60,2,1,evaluation,Gas Retained,RF,216,0.09746907599992483,0,
+fixed,Random,60,2,1,evaluation,Oil Produced Volume,MLP,216,0.06309778500008179,1,"lbfgs failed to converge after 200 iteration(s) (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=200).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html"
+fixed,Random,60,2,1,evaluation,Oil Produced Volume,GBR,216,0.052998090000073717,0,
+fixed,Random,60,2,1,evaluation,Oil Produced Volume,RF,216,0.0986609670001144,0,
+fixed,Random,60,3,1,evaluation,Gas Retained,MLP,216,0.01483825699983754,0,
+fixed,Random,60,3,1,evaluation,Gas Retained,GBR,216,0.04838078599982509,0,
+fixed,Random,60,3,1,evaluation,Gas Retained,RF,216,0.10522776999982852,0,
+fixed,Random,60,3,1,evaluation,Oil Produced Volume,MLP,216,0.06966867699998147,1,"lbfgs failed to converge after 200 iteration(s) (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=200).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html"
+fixed,Random,60,3,1,evaluation,Oil Produced Volume,GBR,216,0.051366086000143696,0,
+fixed,Random,60,3,1,evaluation,Oil Produced Volume,RF,216,0.106975218000116,0,
+fixed,Random,60,4,1,evaluation,Gas Retained,MLP,216,0.01605050500006655,0,
+fixed,Random,60,4,1,evaluation,Gas Retained,GBR,216,0.051477077999834364,0,
+fixed,Random,60,4,1,evaluation,Gas Retained,RF,216,0.12868170100000498,0,
+fixed,Random,60,4,1,evaluation,Oil Produced Volume,MLP,216,0.08818805999999313,1,"lbfgs failed to converge after 200 iteration(s) (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=200).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html"
+fixed,Random,60,4,1,evaluation,Oil Produced Volume,GBR,216,0.05141099200000099,0,
+fixed,Random,60,4,1,evaluation,Oil Produced Volume,RF,216,0.0975958469998659,0,
+fixed,Random,60,5,1,evaluation,Gas Retained,MLP,216,0.017898393999985274,0,
+fixed,Random,60,5,1,evaluation,Gas Retained,GBR,216,0.051817524999933084,0,
+fixed,Random,60,5,1,evaluation,Gas Retained,RF,216,0.1190550810001696,0,
+fixed,Random,60,5,1,evaluation,Oil Produced Volume,MLP,216,0.07086402400000225,1,"lbfgs failed to converge after 200 iteration(s) (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=200).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html"
+fixed,Random,60,5,1,evaluation,Oil Produced Volume,GBR,216,0.05168712499994399,0,
+fixed,Random,60,5,1,evaluation,Oil Produced Volume,RF,216,0.0987122989999989,0,
+fixed,LHS,60,1,1,evaluation,Gas Retained,MLP,216,0.02147405899995647,0,
+fixed,LHS,60,1,1,evaluation,Gas Retained,GBR,216,0.06186852400014686,0,
+fixed,LHS,60,1,1,evaluation,Gas Retained,RF,216,0.10038799499989182,0,
+fixed,LHS,60,1,1,evaluation,Oil Produced Volume,MLP,216,0.07460964000006243,1,"lbfgs failed to converge after 200 iteration(s) (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=200).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html"
+fixed,LHS,60,1,1,evaluation,Oil Produced Volume,GBR,216,0.050345348000064405,0,
+fixed,LHS,60,1,1,evaluation,Oil Produced Volume,RF,216,0.1036545639999531,0,
+fixed,LHS,60,2,1,evaluation,Gas Retained,MLP,216,0.0301902890000747,0,
+fixed,LHS,60,2,1,evaluation,Gas Retained,GBR,216,0.04971335699997326,0,
+fixed,LHS,60,2,1,evaluation,Gas Retained,RF,216,0.09924926899998354,0,
+fixed,LHS,60,2,1,evaluation,Oil Produced Volume,MLP,216,0.06880822499988426,1,"lbfgs failed to converge after 200 iteration(s) (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=200).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html"
+fixed,LHS,60,2,1,evaluation,Oil Produced Volume,GBR,216,0.05132606300003317,0,
+fixed,LHS,60,2,1,evaluation,Oil Produced Volume,RF,216,0.09750652200000332,0,
+fixed,LHS,60,3,1,evaluation,Gas Retained,MLP,216,0.016222539999944274,0,
+fixed,LHS,60,3,1,evaluation,Gas Retained,GBR,216,0.04897560500012332,0,
+fixed,LHS,60,3,1,evaluation,Gas Retained,RF,216,0.09559983300005115,0,
+fixed,LHS,60,3,1,evaluation,Oil Produced Volume,MLP,216,0.08765373300002466,1,"lbfgs failed to converge after 200 iteration(s) (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=200).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html"
+fixed,LHS,60,3,1,evaluation,Oil Produced Volume,GBR,216,0.05368895800006612,0,
+fixed,LHS,60,3,1,evaluation,Oil Produced Volume,RF,216,0.10391840900001625,0,
+fixed,LHS,60,4,1,evaluation,Gas Retained,MLP,216,0.021996729999955278,0,
+fixed,LHS,60,4,1,evaluation,Gas Retained,GBR,216,0.050178144000028624,0,
+fixed,LHS,60,4,1,evaluation,Gas Retained,RF,216,0.09931181000001743,0,
+fixed,LHS,60,4,1,evaluation,Oil Produced Volume,MLP,216,0.07067104299994753,1,"lbfgs failed to converge after 200 iteration(s) (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=200).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html"
+fixed,LHS,60,4,1,evaluation,Oil Produced Volume,GBR,216,0.049203768000097625,0,
+fixed,LHS,60,4,1,evaluation,Oil Produced Volume,RF,216,0.10007805899999767,0,
+fixed,LHS,60,5,1,evaluation,Gas Retained,MLP,216,0.014056891000109317,0,
+fixed,LHS,60,5,1,evaluation,Gas Retained,GBR,216,0.04927797200002715,0,
+fixed,LHS,60,5,1,evaluation,Gas Retained,RF,216,0.10077752799998052,0,
+fixed,LHS,60,5,1,evaluation,Oil Produced Volume,MLP,216,0.06670544999997219,1,"lbfgs failed to converge after 200 iteration(s) (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=200).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html"
+fixed,LHS,60,5,1,evaluation,Oil Produced Volume,GBR,216,0.05955198700007713,0,
+fixed,LHS,60,5,1,evaluation,Oil Produced Volume,RF,216,0.09733839500017893,0,

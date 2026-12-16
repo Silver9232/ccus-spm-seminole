@@ -1,0 +1,72 @@
+{
+  "status": "partial reproduction; public-oriented de-identified candidate; no new Flow simulations",
+  "source_upload_sha256": "9d08103ad3ed9e7472ac63f33638dd486de6d4dc6d98440e735d00cbdabe0960",
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "scikit_learn": "1.8.0",
+    "mako": "1.3.12"
+  },
+  "checks": {
+    "automated_tests": {
+      "passed": 10,
+      "total": 10
+    },
+    "static_rendering": {
+      "cases_rendered": 1300,
+      "example_decks_exact_byte_matches": 4,
+      "simulator_checksums_verified": 19
+    },
+    "archived_source_comparison": {
+      "generic_example_decks_active_tokens_equal_after_name_title_substitution": 4,
+      "non_grid_includes_active_tokens_equal_after_name_substitution": 7,
+      "grid_horizontal_translation_exact_decimal": true,
+      "grid_vertical_coordinates_unchanged": true,
+      "grid_other_tokens_unchanged": true,
+      "private_original_summary_pairs_reread": 4,
+      "original_endpoint_references_agree": true,
+      "original_identifying_files_not_included": true
+    },
+    "known_identifier_scan": {
+      "original_well_identifiers_checked": 16,
+      "known_field_and_export_metadata_checked": true,
+      "findings": 0,
+      "scope": "Known identifier strings in distribution filenames and file bytes; does not guarantee non-identifiability of field-derived geometry or study context."
+    },
+    "historical_and_analysis_data": {
+      "datasets": 8,
+      "historical_rows": 1300,
+      "corrected_cases": 3,
+      "all_sampled_inputs_preserved": true,
+      "regenerated_analysis_tables_match": true
+    },
+    "saved_manuscript_comparison": {
+      "matched": 106,
+      "total": 110,
+      "discrepancies": 4,
+      "file": "validation/manuscript_comparison.csv"
+    },
+    "fresh_baseline_refit": {
+      "models": [
+        "OLS",
+        "Quadratic"
+      ],
+      "protocol": "comparative; five repetitions of ten outer folds; 216 fit cases; both sampling designs and both targets",
+      "mean_rmse_and_sample_sd_pairs_matching_saved_metrics": 8,
+      "max_abs_difference_rmse_mean": 0.0,
+      "max_abs_difference_rmse_std": 0.0,
+      "max_abs_difference_r2_mean": 0.0,
+      "max_abs_difference_r2_std": 0.0
+    },
+    "generic_flow_replay": {
+      "executed": false,
+      "reason": "OPM Flow executable not available in consolidation environment"
+    },
+    "full_final_R3_reproduction": {
+      "confirmed": false,
+      "details": "docs/RELEASE_CHECKLIST.md"
+    }
+  }
+}

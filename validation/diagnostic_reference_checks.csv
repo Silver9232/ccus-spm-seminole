@@ -1,0 +1,5 @@
+case_id,elapsed_days,report_records,completion_banner,flow_version,Gas Retained,Oil Produced Volume,Gas Injected Volume,Gas Produced Volume,status
+LHS_200_003,755.0,32,True,Flow Version     =  2026.04 (Ubuntu 24.04.4 LTS: 2026.04-1~noble),404464.515625,51253.76953125,570096.75,165632.234375,"archived diagnostic record, prior to de-identification; original binaries withheld"
+LHS_200_133,755.0,32,True,Flow Version     =  2026.04 (Ubuntu 24.04.4 LTS: 2026.04-1~noble),361242.203125,51069.04296875,520017.90625,158775.703125,"archived diagnostic record, prior to de-identification; original binaries withheld"
+LHS_300_279,755.0,32,True,Flow Version     =  2026.04 (Ubuntu 24.04.4 LTS: 2026.04-1~noble),360462.03125,51286.703125,518452.96875,157990.9375,"archived diagnostic record, prior to de-identification; original binaries withheld"
+LHS_300_282,755.0,32,True,Flow Version     =  2026.04 (Ubuntu 24.04.4 LTS: 2026.04-1~noble),368106.953125,51404.2265625,526048.5625,157941.609375,"archived diagnostic record, prior to de-identification; original binaries withheld"

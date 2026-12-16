@@ -1,0 +1,21 @@
+experiment,design,config,seed,partition,target,model,n_eval,rmse,r2
+comparative,LHS,216,7,evaluation,Gas Retained,GBR,300,1500.273789787243,0.99922024718894
+comparative,LHS,216,7,evaluation,Oil Produced Volume,GBR,300,61.68858972881001,0.9813490066104346
+comparative,LHS,216,8,evaluation,Gas Retained,GBR,300,1453.1866462580813,0.9992684252600005
+comparative,LHS,216,8,evaluation,Oil Produced Volume,GBR,300,62.859408566591654,0.980634314911594
+comparative,LHS,216,10,evaluation,Gas Retained,GBR,300,1496.8354129170234,0.9992238172196237
+comparative,LHS,216,10,evaluation,Oil Produced Volume,GBR,300,64.76645108209506,0.9794414497908354
+comparative,LHS,216,21,evaluation,Gas Retained,GBR,300,1491.6636345457048,0.9992291715964484
+comparative,LHS,216,21,evaluation,Oil Produced Volume,GBR,300,63.358519300650435,0.9803255625838723
+comparative,LHS,216,42,evaluation,Gas Retained,GBR,300,1543.4179173885268,0.9991747548508915
+comparative,LHS,216,42,evaluation,Oil Produced Volume,GBR,300,68.40922877368058,0.9770637891142334
+comparative,Random,216,7,evaluation,Gas Retained,GBR,300,1530.8378281683706,0.9992078425407808
+comparative,Random,216,7,evaluation,Oil Produced Volume,GBR,300,64.66877512758256,0.9817819789728234
+comparative,Random,216,8,evaluation,Gas Retained,GBR,300,1517.8331060571531,0.9992212443913707
+comparative,Random,216,8,evaluation,Oil Produced Volume,GBR,300,63.42414466777318,0.9824764873348847
+comparative,Random,216,10,evaluation,Gas Retained,GBR,300,1549.2040102271858,0.9991887207463023
+comparative,Random,216,10,evaluation,Oil Produced Volume,GBR,300,62.90041466292683,0.9827646960944225
+comparative,Random,216,21,evaluation,Gas Retained,GBR,300,1601.4285068244778,0.9991331014924304
+comparative,Random,216,21,evaluation,Oil Produced Volume,GBR,300,61.78820847902186,0.9833688172763632
+comparative,Random,216,42,evaluation,Gas Retained,GBR,300,1478.5219302521925,0.9992610608335115
+comparative,Random,216,42,evaluation,Oil Produced Volume,GBR,300,62.90663793444945,0.9827612854561103
